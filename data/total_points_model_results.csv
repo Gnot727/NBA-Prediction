@@ -2,6 +2,8 @@ Model,MAE,RMSE,R2
 Ridge (rolling only),14.915577,18.914043,0.095427
 Linear regression,14.916047,18.914058,0.095425
 Ridge (rolling + context),14.934526,18.927002,0.094187
-Gradient boosting,15.029522,19.100969,0.077459
-Random forest,15.057887,19.1563,0.072106
+Gradient boosting (rolling only),15.029522,19.100969,0.077459
+Gradient boosting (rolling + context),15.050064,19.113651,0.076233
+Random forest (rolling only),15.057887,19.1563,0.072106
+Random forest (rolling + context),15.101878,19.221346,0.065794
 Mean baseline,20.811834,25.775733,-0.679953
