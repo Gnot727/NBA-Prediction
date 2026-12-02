@@ -1,5 +1,6 @@
 Model,MAE,RMSE,R2
 Ridge (pace-efficiency projection),14.86546,18.864277,0.100181
+"Ridge (pace + efficiency, alpha=100)",14.866854,18.867,0.099921
 Ridge (pace + efficiency),14.867311,18.86394,0.100213
 Ridge (rolling only),14.915577,18.914043,0.095427
 Linear regression,14.916047,18.914058,0.095425
